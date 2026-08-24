@@ -1,3 +1,4 @@
+<img width="1853" height="550" alt="{2951FE1A-2884-4A7B-96E4-DB4F923A911F}" src="https://github.com/user-attachments/assets/1b4abd9a-27b0-4b6e-a17e-392f2b911cb3" />
 About The Project:
 Customer segmentation has a lot of potential benefits. It helps a company to develop an effective strategy for targeting its customers. This has a direct impact on the entire product development cycle, the budget management practices, and the plan for delivering targeted promotional content to customers. Customer segmentation can also help a company to understand how its customers are alike, what is important to them, and what is not. Often such information can be used to develop personalized relevant content for different customer bases.
 
@@ -265,3 +266,6 @@ FURTHER IMPROVEMENT
 Product Category could be incorporated into the segmentation. Further product description can be used to derive the product categories with the help of NLP.
 Conducting deeper segmentation on customers based on their geographical location, and demographic and psychographic factors.
 Taking other factors such as geographical location, demographic, psychographic factors and purchase history into consideration we can build a predictive model to predict thier next purchase for them and for the customers with similar attributes.# Customer-Classification
+
+
+
