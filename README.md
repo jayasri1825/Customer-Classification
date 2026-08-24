@@ -1,4 +1,4 @@
-<img width="1853" height="550" alt="{2951FE1A-2884-4A7B-96E4-DB4F923A911F}" src="https://github.com/user-attachments/assets/1b4abd9a-27b0-4b6e-a17e-392f2b911cb3" />
+
 About The Project:
 Customer segmentation has a lot of potential benefits. It helps a company to develop an effective strategy for targeting its customers. This has a direct impact on the entire product development cycle, the budget management practices, and the plan for delivering targeted promotional content to customers. Customer segmentation can also help a company to understand how its customers are alike, what is important to them, and what is not. Often such information can be used to develop personalized relevant content for different customer bases.
 
